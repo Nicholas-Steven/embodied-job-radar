@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T18:00:23+00:00",
+  "generated_at": "2026-12-18T05:48:41+00:00",
   "active_jobs": 30,
-  "new_today": 0,
+  "new_today": 19,
   "high_match": 3,
   "closing_soon": 0,
-  "total_jobs": 619,
+  "total_jobs": 638,
   "official_verified": 30,
-  "unknown_status": 589,
+  "unknown_status": 608,
   "topics": {
     "VLA": 10,
     "强化学习": 6,
