@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T06:50:57+00:00",
+  "run_at": "2026-12-25T18:56:09+00:00",
   "successful_sources": [
     {
       "id": "spirit_2027",
@@ -44,7 +44,7 @@
   ],
   "failed_sources": [],
   "discovered_jobs": 273,
-  "new_jobs": 8,
+  "new_jobs": 0,
   "updated_jobs": 0,
   "duplicate_jobs": 3,
   "preserved_jobs": 378,
